@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/sravanthi/Desktop/app/app.csproj",
+      "projectUniqueName": "/Users/sravanthi/Desktop/backend-projects/parkinglot/app.csproj",
       "projectName": "app",
-      "projectPath": "/Users/sravanthi/Desktop/app/app.csproj",
+      "projectPath": "/Users/sravanthi/Desktop/backend-projects/parkinglot/app.csproj",
       "packagesPath": "/Users/sravanthi/.nuget/packages/",
-      "outputPath": "/Users/sravanthi/Desktop/app/obj/",
+      "outputPath": "/Users/sravanthi/Desktop/backend-projects/parkinglot/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/sravanthi/.nuget/NuGet/NuGet.Config"
